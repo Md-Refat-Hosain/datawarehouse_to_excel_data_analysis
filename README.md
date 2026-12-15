@@ -93,6 +93,6 @@ Tracks customer counts, `sales_amount`, and `quantity` by year from **2010** to 
 ## Repository Contents
 
 * `images/` — Exported/source tables used for Excel analysis.<br>
-* `excel/` — Completed Excel workbook (`.xlsx`) containing PivotTables, KPIs, and charts.<br>
-* `screenshots/` — Visual snapshots of workbook tabs and charts referenced in this `README.md`.
+* `analysis pdf/` — Completed Excel workbook (`.pdf`) containing PivotTables, KPIs, and charts.<br>
+
 ```[cite: 1, 2, 3, 4, 5, 6, 10, 11, 12]
